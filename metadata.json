@@ -1,0 +1,6 @@
+{
+  "name": "Zikran AI",
+  "description": "Zikran AI - A Premium Production-Ready AI Platform featuring AI Chat, AI Writer, Multimodal Image and PDF Analysis, OCR, Language Translator, and Code Studio.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
